@@ -25,9 +25,9 @@
 #include "mocap4r2_interfaces/srv/set_origin.hpp"
 #include "rclcpp/rclcpp.hpp"
 #include "tf2/LinearMath/Transform.hpp"
-#include "tf2_ros/buffer.hpp"
-#include "tf2_ros/transform_broadcaster.hpp"
-#include "tf2_ros/transform_listener.hpp"
+#include "tf2_ros/buffer.h"
+#include "tf2_ros/transform_broadcaster.h"
+#include "tf2_ros/transform_listener.h"
 
 namespace mocap4r2_robot_gt
 {
